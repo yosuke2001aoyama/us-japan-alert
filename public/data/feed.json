@@ -1,16 +1,12 @@
 {
-  "generatedAt": "2026-12-19T11:57:01.729Z",
+  "generatedAt": "2026-12-19T16:58:30.041Z",
   "mode": "live",
   "sources": {
-    "ok": 109,
-    "failed": 5,
+    "ok": 113,
+    "failed": 1,
     "total": 114,
     "failedNames": [
-      "U.S. Department of State",
-      "U.S. Treasury",
-      "公開検索 · President of the United States",
-      "公開検索 · Commerce Secretary Howard Lutnick",
-      "公開検索 · U.S. Representative Ami Bera"
+      "U.S. Department of State"
     ],
     "coverage": [
       {
@@ -46,7 +42,7 @@
       {
         "id": "us-economic-statecraft",
         "label": "米通商・制裁・輸出管理",
-        "ok": 4,
+        "ok": 5,
         "total": 5
       },
       {
@@ -88,7 +84,7 @@
       {
         "id": "official-social",
         "label": "公式SNS・直接巡回",
-        "ok": 44,
+        "ok": 47,
         "total": 47
       },
       {
@@ -137,27 +133,6 @@
       "verificationNote": "公式発表前の観測・関係者情報を含む可能性があります。",
       "alertTier": "monitor",
       "alertReason": "監視"
-    },
-    {
-      "id": "bGxzUVRkbmNFeHpRbGxKY214VWNsbz9vYz01",
-      "title": "高市内閣総理大臣と国家安全保障局長、防衛事務次官及び統合幕僚長との面会に関する質問主意書",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN3ZNY3RHb2UyODh2LUdlNTkyOFk4Mk9MY1hMUEZSN1VaSGY5TmRjVHBGRDc2MzBzeEppUmZDclNjczh1RjEyTXdsNmxyVEs1TFpkSHFrRzBfbVR6ZWtvR0hlYVdra0c5eV9lRzdBX1hodm84ellsQTdncExzQllJcmxUclo?oc=5",
-      "source": "参議院",
-      "publishedAt": "2026-12-19T03:15:55.000Z",
-      "summary": "",
-      "official": true,
-      "coverage": "legislatures",
-      "relevant": true,
-      "japanRelated": true,
-      "category": "首脳・閣僚",
-      "priority": 81,
-      "english": false,
-      "socialPost": false,
-      "verification": "official",
-      "verificationLabel": "一次情報",
-      "verificationNote": "政府・公的機関の一次情報です。",
-      "alertTier": "important",
-      "alertReason": "重要"
     },
     {
       "id": "U0hKNFdFMWllREozUzB4UE0zSktPQT9vYz01",
@@ -321,6 +296,27 @@
       "verificationNote": "報道機関による記事です。一次情報の有無を継続確認します。",
       "alertTier": "important",
       "alertReason": "重要"
+    },
+    {
+      "id": "WkhhVGRrYWpSUk1UTjRjbVpKWm1ZMT9vYz01",
+      "title": "高市首相、原潜導入の結論は「予断せず検討に着手」 安保3文書",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96UVhMczh2MnFIQU1JR25NeDJwSFNqVDRyWWpZZVN2M3pLSlhnZjFscVQ0SHhNNFVXRm12VnRZSTgzQ3FmVFVCZFVoWmZLclpHbUNCUF9NbFZHaTdkajRRMTN4cmZJZmY1?oc=5",
+      "source": "毎日新聞",
+      "publishedAt": "2026-12-18T12:24:41.000Z",
+      "summary": "",
+      "official": false,
+      "coverage": "bilateral-signals",
+      "relevant": true,
+      "japanRelated": true,
+      "category": "議会・政治",
+      "priority": 58,
+      "english": false,
+      "socialPost": false,
+      "verification": "reported-observation",
+      "verificationLabel": "報道・観測",
+      "verificationNote": "公式発表前の観測・関係者情報を含む可能性があります。",
+      "alertTier": "monitor",
+      "alertReason": "監視"
     },
     {
       "id": "SazgxYkZKNlpHSTNRVmhYTkRGblZRP29jPTU",
@@ -532,6 +528,27 @@
       "alertReason": "監視"
     },
     {
+      "id": "VHpCR2RFdFpOa2MxT1hJd1RFNXZhQT9vYz01",
+      "title": "「国家安全保障戦略」を始めとする「三文書」の策定について（外務大臣メッセージ）｜外務省",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10WmNlS3FHb1F6X2M3TmdiMDZZcUxXMFVFa3lSRWtZTldpTVE2Vm9xZGFkSmhRSHBPdXQyLXdoeUxwUGFMNndGdVJDb3czaXdQa1RhYVV4VTRLbGNCTzBGdEtZNkc1OXIwTE5vaA?oc=5",
+      "source": "Ministry of Foreign Affairs of Japan",
+      "publishedAt": "2026-12-18T08:05:43.000Z",
+      "summary": "",
+      "official": true,
+      "coverage": "jp-leadership",
+      "relevant": true,
+      "japanRelated": true,
+      "category": "外交・安保",
+      "priority": 73,
+      "english": false,
+      "socialPost": false,
+      "verification": "official",
+      "verificationLabel": "一次情報",
+      "verificationNote": "政府・公的機関の一次情報です。",
+      "alertTier": "monitor",
+      "alertReason": "監視"
+    },
+    {
       "id": "WFpRT1VBMTg2N1AwWTZBMjExQzIwMDAwMDAv",
       "title": "高市首相、防衛力強化の追加財源「段階的に確保」 予算改革などで",
       "url": "https://www.nikkei.com/article/DGXZQOUA1867P0Y6A211C2000000/",
@@ -734,12 +751,12 @@
       "alertReason": "監視"
     },
     {
-      "id": "ZbGcxVUhKcVZXdHdkemhWVWpGSVh3P29jPTU",
-      "title": "円相場、１６１円４７～４８銭＝１８日午前９時現在",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xUmxvN2Fpb3BlZXI4VHJQcy1tQi1UVlJBT1BKQkZNWDB4a2RJaUxXUzJnSnRDUlJoZUlYMTBIaTdsX0o2Ylg1UHJqVWtwdzhVUjFIXw?oc=5",
+      "id": "aRkp5VmtGWWVrSklUbkUxVFhrM1RBP29jPTU",
+      "title": "◎円相場、１６１円４７～４８銭＝１８日午前９時現在",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yQWZwazN1bmZadTBaNmZlSDYwV0czV0hUWTl2V1N0RzNIOXBPNTdwWXdRbGVCazJnZXZ2MEJERnZUQWIwZFJyVkFYekJITnE1TXk3TA?oc=5",
       "source": "時事通信ニュース",
-      "publishedAt": "2026-12-18T00:07:00.000Z",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xUmxvN2Fpb3BlZXI4VHJQcy1tQi1UVlJBT1BKQkZNWDB4a2RJaUxXUzJnSnRDUlJoZUlYMTBIaTdsX0o2Ylg1UHJqVWtwdzhVUjFIXw?oc=5\" target=\"_blank\"&gt;円相場、１６１円４７～４８銭＝１８日午前９時現在&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;時事通信ニュース&lt;/font&gt;",
+      "publishedAt": "2026-12-18T00:06:00.000Z",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yQWZwazN1bmZadTBaNmZlSDYwV0czV0hUWTl2V1N0RzNIOXBPNTdwWXdRbGVCazJnZXZ2MEJERnZUQWIwZFJyVkFYekJITnE1TXk3TA?oc=5\" target=\"_blank\"&gt;◎円相場、１６１円４７～４８銭＝１８日午前９時現在&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;時事通信ニュース&lt;/font&gt;",
       "category": "通商・経済",
       "priority": 98,
       "japanRelated": true,
@@ -1204,9 +1221,9 @@
       "alertReason": "重要"
     },
     {
-      "id": "puUmxkbllsZDZNR05rT1VWeGQwdEI_b2M9NQ",
+      "id": "RXQyZURSc2RuTlpjMDVwYkc5bVUycz9vYz01",
       "title": "MEMORANDUM FOR RECORD 16 December 2026 FROM: PROTECTION DIRECTORATE, UNITED STATES FORCES, JAPAN SUBJECT: Consolidated USFJ Off-",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM2paOWV1a3FGbWg3SXN4Nk1fR3V1VTFSZjR2Z1dqcjA4SE41dnN1UFFjZ2JnZzBkRVdpOEc2OC1iMk1NNnduXzQ0WE5YYkJFLVl3WFBTejlkc1hGY3JoS0N2WWFPODBqaFotZzR6S1hEdllrREVfVm5HZl9rQTZnRldnYld6MGNkOUVxd0tB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaTI5Wm5QTmxaOElNYkFneFhjaGwzOU9FV2ZhUnVUWEdmX2xmb3JPZm12aUxfSU1xWHNlVGpiUk5Bc2R2Ymk2SFYtcjg2U2RpRDBxblNzZ0o0eFd1RXJoNlJxajdRdmtxS0R5c1BjRDFzVkVaaXVHX2Z2WVE5UXFTTDBHTUowc3pnZ1BFN3R1ZEZabmhtSDJMVHdVaUM2Y2x0X3VaWDNmRlVEMWtCM1hxekNPNEt2eDRsdnNZc05pbG9mU2s?oc=5",
       "source": "U.S. Forces Japan (.mil)",
       "publishedAt": "2026-12-17T00:38:58.000Z",
       "summary": "",
@@ -2314,27 +2331,6 @@
       "alertReason": "監視"
     },
     {
-      "id": "UXhTRU41Wm1zNVFtUmxPWEpGUTNoQj9vYz01",
-      "title": "New Defense Budget Expands Japan’s Buildup but Highlights Domestic Constraints",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXRyN29IMW1ydXpYZTFHb2owNHhINkNYZ1M2eV93UVQ5bjR5d1NOR0NfajJrWGgxLThOYlNKYlFDejFtQWhPbnFiel8yWEtyRzFzWllPRTJTMFdRdEtvem1LY2lQN0Utb05FSzF0dzhtTFpIQUdRajZCdVR1MjhfZ1ktdDI4SmcxZ0ZWbjZLaWxDZDdHRzQxSEN5Zms5QmRlOXJFQ3hB?oc=5",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "publishedAt": "2026-12-14T17:41:08.000Z",
-      "summary": "",
-      "official": false,
-      "coverage": "policy-analysis",
-      "relevant": true,
-      "japanRelated": true,
-      "category": "外交・安保",
-      "priority": 48,
-      "english": true,
-      "socialPost": false,
-      "verification": "media-report",
-      "verificationLabel": "報道",
-      "verificationNote": "報道機関による記事です。一次情報の有無を継続確認します。",
-      "alertTier": "important",
-      "alertReason": "重要"
-    },
-    {
       "id": "L3N0YXR1cy8yMTMyNTE5MTQyMDU3OTg4MzY5",
       "title": "President Donald J. Trump welcomes leaders from around the world to America as the 2026 G20 Summit begins in Doral, Florida. 🇺🇸 - X. President Donald J. Trump welcomes leaders…",
       "url": "https://x.com/WhiteHouse/status/2132519142057988369",
@@ -3219,6 +3215,27 @@
       "alertReason": "監視"
     },
     {
+      "id": "a1ZYTjNkbVFVcHNXVXRKTVhWbE4wMD9vYz01",
+      "title": "日本成長戦略実行計画（案）",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUVJmNkpTMERhRVZoUVZBbHE3X3dxRzl2dnd2T0tDSHpvLVNVQ2xBV0t0dXhYVnhoLWhtaDEyVFV2TVJsOTFVYlg2aXZocjZTMktqbm0tbTNmaVJXMGhlbFdqeVJMSU9GRGJITS1VSFVnT1g4ZkVXN3dmQUpsWUtJMXVlN00?oc=5",
+      "source": "内閣官房",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "summary": "",
+      "official": true,
+      "coverage": "jp-leadership",
+      "relevant": true,
+      "japanRelated": true,
+      "category": "公式発表",
+      "priority": 61,
+      "english": false,
+      "socialPost": false,
+      "verification": "official",
+      "verificationLabel": "一次情報",
+      "verificationNote": "政府・公的機関の一次情報です。",
+      "alertTier": "monitor",
+      "alertReason": "監視"
+    },
+    {
       "id": "MUpoVlcxbFRsVXlhM1JtVEVzeU9XTT9vYz01",
       "title": "国際刑事裁判所（ＩＣＣ）の司法独立を守るため、米国による制裁への対応などを求めることに関する請願",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVFqTVZnV0tGMlRfUUdXR3FJU1FObHVGU0NGbm11QmhGSV83VF9JX3BTdkI1bFNkSmFkTzI1Y1VGRUhBRGx6a3hKcGdPNXhFeVBBUm5SYWVTTjVwZjhESjR0RmRvdkhzOFZBcEJhX0Z4cHhGZ1JhVW1lTlUya3RmTEsyOWM?oc=5",
@@ -3241,13 +3258,14 @@
     },
     {
       "id": "owZHpsUmN6RkpkMjFJZUVvd1dYSlI_b2M9NQ",
-      "title": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
+      "title": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama - U.S. Department of the Treasury (.gov). READOUT: Secretary of the Tr…",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUdnA4WFBLVlppZ3ZPUTZSeXpiYjZlMnYzTFVfc0dNVUVMX1R6NWpraU9oTVN4bFRaTXloWmwzTDZFUlg3azNVdW5DdXU5S1FuaGZ0dzlRczFJd21IeEowWXJR?oc=5",
-      "source": "U.S. Department of the Treasury (.gov)",
+      "source": "米通商・財務・商務 · Secretary/Trade Representative",
       "publishedAt": "2026-12-03T08:00:00.000Z",
-      "summary": "",
+      "summary": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama - U.S. Department of the Treasury (.gov). READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama U.S. Department of the Treasury (.gov)",
       "official": true,
-      "coverage": "principals",
+      "verifiedSource": true,
+      "actorCountry": "us",
       "relevant": true,
       "japanRelated": true,
       "category": "公式発表",
@@ -3342,12 +3360,12 @@
       "alertReason": "重要"
     },
     {
-      "id": "RFZRY0hRNGNVNW5TVlpyYW01M1NUQT9vYz01",
-      "title": "米国産生ジャガイモ輸入「病害虫で国内生産が崩壊」 農家ら反対集会 [北海道]",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IOGFpNmtrWWN0UHlCc1FTeWZHMmZXVE0zN1N2SGxyblJiVndZN2lraWV5XzdUelZseDFDaThvcFYxdng3RUV0STd0LXNzVXJuUlFBcDRnRDVQcHQ4cU5nSVZram53STA?oc=5",
-      "source": "朝日新聞",
+      "id": "raDFTRGxRTFhReFl6RXdZMUpDVkRRP29jPTU",
+      "title": "生ジャガイモの輸入「病害虫で国内生産が崩壊」 農家ら反対集会（朝日新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mSjBSLW93NzlWeE1TX1dCNVZIbFhQUFF0N3NnbU12WTRyTzEzdGpBeXZWVnF1Q2hLcDhhZkVRZUJsb0hRNVRGdmsxNmQtOXJXT3V6OThoRU1HS3pLZzJ5RlN0MWJ0ZXc1TGp6ODY4Qkh1SDlQLXQxYzEwY1JCVDQ?oc=5",
+      "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-01T08:00:00.000Z",
-      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IOGFpNmtrWWN0UHlCc1FTeWZHMmZXVE0zN1N2SGxyblJiVndZN2lraWV5XzdUelZseDFDaThvcFYxdng3RUV0STd0LXNzVXJuUlFBcDRnRDVQcHQ4cU5nSVZram53STA?oc=5\" target=\"_blank\"&gt;米国産生ジャガイモ輸入「病害虫で国内生産が崩壊」 農家ら反対集会 [北海道]&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;朝日新聞&lt;/font&gt;",
+      "summary": "&lt;a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1mSjBSLW93NzlWeE1TX1dCNVZIbFhQUFF0N3NnbU12WTRyTzEzdGpBeXZWVnF1Q2hLcDhhZkVRZUJsb0hRNVRGdmsxNmQtOXJXT3V6OThoRU1HS3pLZzJ5RlN0MWJ0ZXc1TGp6ODY4Qkh1SDlQLXQxYzEwY1JCVDQ?oc=5\" target=\"_blank\"&gt;生ジャガイモの輸入「病害虫で国内生産が崩壊」 農家ら反対集会（朝日新聞）&lt;/a&gt;&nbsp;&nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo!ニュース&lt;/font&gt;",
       "category": "通商・経済",
       "priority": 94,
       "japanRelated": true,
@@ -3503,27 +3521,6 @@
       "verificationNote": "報道機関による記事です。一次情報の有無を継続確認します。",
       "alertTier": "important",
       "alertReason": "重要"
-    },
-    {
-      "id": "xUVRDMXZhRFZEYm0wdGFUSmZhRVYxP29jPTU",
-      "title": "東北地域における戦略産業クラスター計画の素案",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWRScFVoTHJKYUdDejctMl92N1F0c1BGeFJMTnhrUWU5NFZJcGV0dWFQbUJMcDhBazNJdDJjODZ6T0VEWjhFaVJCYThkci1GU3hZejd0UjN1eFFnM0VwNWl3b1gxMFdjVVVKSVg5NHBmU3M1c1pGbS1QTC1vaDVDbm0taTJfaEV1?oc=5",
-      "source": "内閣官房",
-      "publishedAt": "2026-11-26T08:00:00.000Z",
-      "summary": "",
-      "official": true,
-      "coverage": "jp-leadership",
-      "relevant": true,
-      "japanRelated": true,
-      "category": "公式発表",
-      "priority": 61,
-      "english": false,
-      "socialPost": false,
-      "verification": "official",
-      "verificationLabel": "一次情報",
-      "verificationNote": "政府・公的機関の一次情報です。",
-      "alertTier": "monitor",
-      "alertReason": "監視"
     },
     {
       "id": "lsZHJlbi13aXRoLXRoZWlyLWZhbWlsaWVzLw",
